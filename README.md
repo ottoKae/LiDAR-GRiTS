@@ -1,16 +1,35 @@
-# LiDAR-GRiTS
+<p align="center"><img src="assets/logo.svg" width="160" alt="Three lidar tracks crossing an MGRS tile"></p>
+<h1 align="center">LiDAR-GRiTS</h1>
+<p align="center">
+  <em>A local archive for NASA GEDI, ICESat-2 and ICESat observations.</em><br>
+  <em>Choose your MGRS tiles, then download individual years or the full mission record.</em>
+</p>
+<p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center">
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 or later"></a>
+  <a href="https://github.com/ottoKae/LiDAR-GRiTS/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-orange" alt="Release v0.1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="Apache License 2.0"></a>
+</p>
+<p align="center">
+  <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Windows-Python%203.12-0078D4" alt="Windows tests on Python 3.12"></a>
+  <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Ubuntu-Python%203.10-E95420?logo=ubuntu&amp;logoColor=white" alt="Ubuntu tests on Python 3.10"></a>
+  <a href="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml"><img src="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml/badge.svg?branch=main" alt="Test status on main"></a>
+</p>
+<p align="center"><a href="#quick-start">Quick start</a> · <a href="#download-resume-and-query">Download and query</a> · <a href="#verified-tile-years">49QHE results</a></p>
 
-English | [简体中文](README.zh-CN.md)
+---
 
-LiDAR-GRiTS discovers, downloads and queries NASA spaceborne lidar observations for a fixed set of MGRS tiles. Select individual years or a product’s full history. Each product retains its native measurements, observation identifiers and quality flags.
+## Mission legend
 
-| Mission and default NASA product | Observation stored | Meaning of the height field |
-|---|---|---|
-| GEDI · [GEDI02_A V003](https://data.nasa.gov/dataset/gedi-l2a-elevation-and-height-metrics-data-global-footprint-level-v003) | Laser footprint | `rh98` is the 98th percentile relative height of the waveform above the detected ground, in metres. V002 is also supported. |
-| ICESat-2 · [ATL08 V007](https://nsidc.org/data/atl08/versions/7) | Nominal 100 m along-track land segment | `h_canopy` estimates canopy height above local terrain. `h_te_best_fit` gives terrain elevation above the WGS84 ellipsoid. |
-| ICESat / GLAS · [GLAH14 V034](https://nsidc.org/data/glah14/versions/34) | 40 Hz land-surface laser shot | `d_elev` gives surface elevation above the TOPEX/Poseidon ellipsoid. Estimating canopy height requires a separate ground reference. |
+The three tracks in the logo show what one record represents for each mission. Each product keeps its native observation IDs and quality flags in annual GeoParquet files indexed by SQLite. Use `query-region` to see coverage and counts across missions, then `query` to export records for one product.
 
-### Quick start
+| Symbol | Mission and default NASA product | One record | Height reference |
+|:---:|---|---|---|
+| ● | GEDI · [GEDI02_A V003](https://data.nasa.gov/dataset/gedi-l2a-elevation-and-height-metrics-data-global-footprint-level-v003) | Laser footprint, about 25 m across | `rh98` is the height above detected ground at the 98th percentile of cumulative waveform energy, in metres. V002 is also supported. |
+| ▬ | ICESat-2 · [ATL08 V007](https://nsidc.org/data/atl08/versions/7) | Nominal 100 m along-track land segment | `h_canopy` estimates canopy height above local terrain. `h_te_best_fit` gives terrain elevation above the WGS84 ellipsoid. |
+| ◆ | ICESat / GLAS · [GLAH14 V034](https://nsidc.org/data/glah14/versions/34) | 40 Hz land-surface laser shot | `d_elev` gives surface elevation above the TOPEX/Poseidon ellipsoid. Estimating canopy height requires a separate ground reference. |
+
+## Quick start
 
 Use Python 3.10 or later. These PowerShell commands create and list a local GEDI collection using the included [49QHE example grid](examples/49QHE.parquet). After installation this step runs offline.
 
@@ -26,7 +45,7 @@ lidar-grits collection list --tiles 49QHE --store $store
 
 The result includes a `collection_id`. To manage another area, provide a GeoParquet grid with a `mgrs_tile_id` column and tile polygons, then pass one or more IDs to `--tiles`. Their union defines the collection boundary. Existing GEDI-GRiTS users can keep using the `gedi-grits` command and existing stores. When migrating a Python environment, uninstall the old distribution with `python -m pip uninstall gedi-grits` before installing this one. Both distributions install the same Python import package.
 
-### Download, resume and query
+## Download, resume and query
 
 NASA Common Metadata Repository discovery is public. For downloads configure Earthdata Login through `earthaccess` using an environment credential or netrc. Keep credentials outside the repository. [Earthdata Login](https://urs.earthdata.nasa.gov/) · [earthaccess authentication](https://earthaccess.readthedocs.io/en/stable/user/explanation/authenticate/)
 
@@ -55,13 +74,13 @@ lidar-grits sync --plan $glasPlan --store $store
 lidar-grits query-region --tiles 49QHE --years 2006 2021 --store $store
 ```
 
-### Archive and local access
+## Archive and local access
 
 - **Coverage.** `query-region` reads the local catalog for all three default NASA product versions. It reports coverage status, source granules, active files, unique in-area observations and available quality counts by UTC observation year. Unscanned years, partial downloads, completed empty years and dates outside a mission have distinct states.
 - **Storage.** GeoParquet partitions live under `data/<product>/<version>/<collection_id>/year=YYYY/` inside the store. Read active partitions through the CLI or `catalog.sqlite` to avoid counting superseded revisions. The archive keeps the selected fields for in-area observations, including low-quality records. Original granules can be retrieved from NASA when needed.
 - **Queries.** `query` uses an inclusive UTC start and exclusive end. Add `--output result.parquet` to export, `--tiles` or `--aoi polygon.geojson` to narrow the area. Incomplete coverage requires an explicit `--allow-partial` for export. GEDI `samples` exports unique, quality-filtered RH98 points for downstream workflows. For ATL08, inspect the native canopy and terrain quality scores for the intended analysis.
 
-### Verified tile-years
+## Verified tile-years
 
 These full-year runs used the 49QHE management area. The granule counts include candidates whose bounding boxes intersected the tile but contributed zero in-area observations. [NASA discovery snapshot](docs/evidence/49QHE-three-mission-cmr.json) · [Local archive counts](docs/evidence/49QHE-three-mission-archive.json)
 

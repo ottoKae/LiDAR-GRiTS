@@ -1,3 +1,4 @@
 include README.zh-CN.md
+include assets/logo.svg
 include examples/49QHE.parquet examples/README.md
 include docs/evidence/49QHE-three-mission-archive.json docs/evidence/49QHE-three-mission-cmr.json

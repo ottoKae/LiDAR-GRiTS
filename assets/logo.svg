@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"
+     role="img" aria-labelledby="title desc">
+  <title id="title">LiDAR-GRiTS</title>
+  <desc id="desc">Three laser tracks cross a management tile. Circles represent GEDI footprints,
+    bars represent ICESat-2 ATL08 land segments, and diamonds represent ICESat GLAS shots.</desc>
+  <circle cx="96" cy="96" r="91" fill="#102935" stroke="#71929e" stroke-width="2"/>
+  <g transform="rotate(-12 96 96)">
+    <rect x="43" y="43" width="106" height="106" rx="3"
+          fill="#193946" stroke="#73919a" stroke-width="2"/>
+    <path d="M78 44v104m36-104v104M44 78h104M44 114h104"
+          fill="none" stroke="#335663" stroke-width="1.5"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round">
+      <path d="M29 62h134" stroke="#589b88"/>
+      <path d="M20 96h152" stroke="#b99864"/>
+      <path d="M29 130h134" stroke="#658aaf"/>
+    </g>
+    <g fill="#80ebbd">
+      <circle cx="58" cy="62" r="5.5"/>
+      <circle cx="83" cy="62" r="5.5"/>
+      <circle cx="109" cy="62" r="5.5"/>
+      <circle cx="134" cy="62" r="5.5"/>
+    </g>
+    <g fill="#ffd080">
+      <rect x="51" y="91" width="25" height="10" rx="2"/>
+      <rect x="83.5" y="91" width="25" height="10" rx="2"/>
+      <rect x="116" y="91" width="25" height="10" rx="2"/>
+    </g>
+    <path d="M61 123l7 7-7 7-7-7z M96 123l7 7-7 7-7-7z M131 123l7 7-7 7-7-7z"
+          fill="#9accff"/>
+  </g>
+</svg>
