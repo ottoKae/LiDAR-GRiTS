@@ -1,5 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="160" alt="三条激光观测轨迹穿过一个 MGRS 瓦片"></p>
-<h1 align="center">LiDAR-GRiTS</h1>
+<p align="center"><img src="assets/logo.svg" width="224" height="189" alt="LiDAR-GRiTS，橙色轨道环绕三类激光观测轨迹"></p>
 <p align="center">
   <em>在本地管理 NASA 的 GEDI、ICESat-2 和 ICESat 星载激光观测。</em><br>
   <em>选定 MGRS 瓦片，按指定年份或任务全历史下载。</em>

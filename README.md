@@ -1,5 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="160" alt="Three lidar tracks crossing an MGRS tile"></p>
-<h1 align="center">LiDAR-GRiTS</h1>
+<p align="center"><img src="assets/logo.svg" width="224" height="189" alt="LiDAR-GRiTS — three laser observation tracks within an orange orbit"></p>
 <p align="center">
   <em>A local archive for NASA GEDI, ICESat-2 and ICESat observations.</em><br>
   <em>Choose your MGRS tiles, then download individual years or the full mission record.</em>

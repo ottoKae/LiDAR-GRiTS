@@ -17,6 +17,8 @@
 !/.github/workflows/test.yml
 !/assets/
 !/assets/logo.svg
+!/assets/logo-preview-light.png
+!/assets/logo-preview-dark.png
 !/examples/
 !/examples/49QHE.parquet
 !/examples/README.md
