@@ -7,6 +7,11 @@
 !/README.md
 !/README.zh-CN.md
 
+!/.agents/
+!/.agents/skills/
+!/.agents/skills/lidar-grits-download/
+!/.agents/skills/lidar-grits-download/SKILL.md
+
 !/.github/
 !/.github/workflows/
 !/.github/workflows/test.yml
