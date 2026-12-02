@@ -15,9 +15,17 @@
   <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Ubuntu-Python%203.10-E95420?logo=ubuntu&amp;logoColor=white" alt="Ubuntu tests on Python 3.10"></a>
   <a href="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml"><img src="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml/badge.svg?branch=main" alt="Test status on main"></a>
 </p>
-<p align="center"><a href="#quick-start">Quick start</a> · <a href="#use-a-coding-agent">Use a coding agent</a> · <a href="#download-resume-and-query">Download and query</a> · <a href="#verified-tile-years">49QHE results</a></p>
+<p align="center"><a href="#use-a-coding-agent">Use a coding agent</a> · <a href="#quick-start">Quick start</a> · <a href="#download-resume-and-query">Download and query</a> · <a href="#verified-tile-years">49QHE results</a></p>
 
 ---
+
+## Use a coding agent
+
+After installing LiDAR-GRiTS and configuring Earthdata Login on the machine running your agent, you can ask:
+
+> Use the 49QHE grid to download GEDI and ICESat-2 observations for 2021 and ICESat observations for 2006 into `lidar-grits-data` beside the repository. Reuse existing data. For each product and year, report the coverage status, the number of unique observations and the number of new archive bytes written during this run.
+
+Open this checkout in a terminal-capable agent such as Codex to use the [download and storage skill](.agents/skills/lidar-grits-download/SKILL.md). In Codex you can also invoke `$lidar-grits-download` explicitly. Ask for “a plan only” to inspect NASA candidate counts before downloading, or “query the existing store” to read local coverage offline. Store paths refer to the machine running the agent.
 
 ## Mission legend
 
@@ -44,14 +52,6 @@ lidar-grits collection list --tiles 49QHE --store $store
 ```
 
 The result includes a `collection_id`. To manage another area, provide a GeoParquet grid with a `mgrs_tile_id` column and tile polygons, then pass one or more IDs to `--tiles`. Their union defines the collection boundary. Existing GEDI-GRiTS users can keep using the `gedi-grits` command and existing stores. When migrating a Python environment, uninstall the old distribution with `python -m pip uninstall gedi-grits` before installing this one. Both distributions install the same Python import package.
-
-## Use a coding agent
-
-Open this checkout in a terminal-capable agent such as Codex after the quick start. The repository includes the [lidar-grits-download skill](.agents/skills/lidar-grits-download/SKILL.md). Configure Earthdata Login in the environment where the agent will download data. Give it the area, products, years and destination in plain language. One request can cover several missions.
-
-> Use the included 49QHE grid. Download GEDI and ICESat-2 for 2021 and ICESat for 2006 into the `lidar-grits-data` directory beside this checkout. Reuse completed downloads. Tell me the coverage status and unique observation count for each product and year.
-
-In Codex you can also invoke `$lidar-grits-download` explicitly. Ask for “a plan only” to inspect NASA candidate counts before downloading, or “query the existing store” to read local coverage offline. Store paths refer to the machine running the agent.
 
 ## Download, resume and query
 

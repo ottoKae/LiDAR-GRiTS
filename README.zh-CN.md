@@ -15,9 +15,17 @@
   <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Ubuntu-Python%203.10-E95420?logo=ubuntu&amp;logoColor=white" alt="Ubuntu 测试使用 Python 3.10"></a>
   <a href="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml"><img src="https://github.com/ottoKae/LiDAR-GRiTS/actions/workflows/test.yml/badge.svg?branch=main" alt="main 分支测试状态"></a>
 </p>
-<p align="center"><a href="#快速开始">快速开始</a> · <a href="#用自然语言调用">用自然语言调用</a> · <a href="#下载续跑与查询">下载与查询</a> · <a href="#已验收的瓦片与年份">49QHE 验收结果</a></p>
+<p align="center"><a href="#用自然语言调用">用自然语言调用</a> · <a href="#快速开始">快速开始</a> · <a href="#下载续跑与查询">下载与查询</a> · <a href="#已验收的瓦片与年份">49QHE 验收结果</a></p>
 
 ---
+
+## 用自然语言调用
+
+安装好 LiDAR-GRiTS，并在运行助手的机器上配置 Earthdata Login 后，可以直接说：
+
+> 用 49QHE 网格，把 2021 年的 GEDI、ICESat-2 和 2006 年的 ICESat 下载到仓库旁的 `lidar-grits-data`。已有数据直接复用，最后按产品和年份报告覆盖状态、唯一观测数和本次新增的归档字节数。
+
+在 Codex 等具备终端权限的助手中打开本仓库，即可使用[下载与存储技能](.agents/skills/lidar-grits-download/SKILL.md)。在 Codex 中也可输入 `$lidar-grits-download` 显式调用。说“只做计划”可以先看 NASA 候选文件数。说“只查询现有归档”可以离线查看覆盖。存储路径以运行助手的那台机器为准。
 
 ## 三源观测图例
 
@@ -44,14 +52,6 @@ lidar-grits collection list --tiles 49QHE --store $store
 ```
 
 返回结果中包含 `collection_id`。管理其他区域时，提供含 `mgrs_tile_id` 列及瓦片多边形的 GeoParquet 网格，用 `--tiles` 指定一个或多个瓦片，所选多边形的并集即为集合边界。原 GEDI-GRiTS 用户可继续使用 `gedi-grits` 命令和既有数据目录。如同一 Python 环境已安装旧发行包，请先运行 `python -m pip uninstall gedi-grits` 再安装本仓库。两个发行包共用 Python 导入包名。
-
-## 用自然语言调用
-
-完成快速安装后，在 Codex 等具备终端权限的助手中打开本仓库。仓库自带[下载与存储技能](.agents/skills/lidar-grits-download/SKILL.md)。在助手实际执行下载的环境配置好 Earthdata Login，即可像下面这样指定管理区、产品、年份和存储位置。
-
-> 用仓库自带的 49QHE 网格，把 2021 年的 GEDI、ICESat-2 和 2006 年的 ICESat 下载到仓库旁的 `lidar-grits-data` 目录。复用已完成的下载，最后按产品和年份告诉我覆盖状态和唯一观测数。
-
-在 Codex 中也可输入 `$lidar-grits-download` 显式调用。说“只做计划”可以先看 NASA 候选文件数。说“只查询现有归档”可以离线查看覆盖。存储路径以运行助手的那台机器为准。
 
 ## 下载、续跑与查询
 
