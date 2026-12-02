@@ -1,0 +1,7 @@
+# 49QHE example grid
+
+[49QHE.parquet](49QHE.parquet) contains one management polygon for the tile used in the [three-mission archive check](../docs/evidence/49QHE-three-mission-archive.json). From the repository root, pass `--mgrs-grid examples/49QHE.parquet --tiles 49QHE` to `lidar-grits collection create`.
+
+The polygon was reconstructed from the raster extent of Copernicus Sentinel-2 L2A scene `S2A_49QHE_20210131_1_L2A`. In EPSG:32649 its red band has 10,980 rows and columns at 10 m spacing, with its upper-left edge at (799980, 2500020) m. The lower-right edge is (909780, 2390220) m. This 109.8 km square includes the overlap between neighbouring Sentinel-2 tiles. [Scene metadata (red asset)](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_49QHE_20210131_1_L2A) · [Copernicus tiling convention](https://sentiwiki.copernicus.eu/web/s2-products)
+
+The GeoParquet stores the four corners as a planar longitude/latitude polygon in OGC:CRS84. To reproduce the pilot boundary, convert the corners with the PROJ inverse projection `+proj=utm +zone=49 +datum=WGS84 +units=m +approx` and round each coordinate to 15 significant digits. Retain the pilot's northeast latitude of `22.5576174431105` degrees. A different rounding at this corner can change the collection ID. The normalized WKB geometry SHA-256 is `9aeb4663df4c4b376c915a8cde6547d197a534aad68b14da0f49da5ef5a9e027`.

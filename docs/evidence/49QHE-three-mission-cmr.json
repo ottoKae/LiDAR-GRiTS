@@ -1,0 +1,47 @@
+{
+  "scope": "CMR candidate granules intersecting the 49QHE bounding box, prior to row-level clipping and QA",
+  "tile": "49QHE",
+  "management_aoi_sha256": "9aeb4663df4c4b376c915a8cde6547d197a534aad68b14da0f49da5ef5a9e027",
+  "bbox_crs84": [
+    113.897029812844,
+    21.5680212096415,
+    114.983423027249,
+    22.5805300286631
+  ],
+  "queried_at_utc": "2026-12-01T15:48:01.2607859Z",
+  "products": [
+    {
+      "product": "GEDI02_A",
+      "version": "003",
+      "year": 2021,
+      "collection_concept_id": "C3974616071-LPCLOUD",
+      "candidate_granules": 66,
+      "example_granule_ur": "GEDI02_A_2021004000840_O11683_03_T07923_02_004_02_V003",
+      "example_concept_id": "G4036078662-LPCLOUD",
+      "example_revision": 1,
+      "query_url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?collection_concept_id=C3974616071-LPCLOUD&bounding_box=113.897029812844,21.5680212096415,114.983423027249,22.5805300286631&temporal=2021-01-01T00:00:00Z,2021-12-31T23:59:59.999999Z&page_size=1"
+    },
+    {
+      "product": "ATL08",
+      "version": "007",
+      "year": 2021,
+      "collection_concept_id": "C3565574177-NSIDC_CPRD",
+      "candidate_granules": 35,
+      "example_granule_ur": "ATL08_20210104050731_01711007_007_01.h5",
+      "example_concept_id": "G3587389183-NSIDC_CPRD",
+      "example_revision": 2,
+      "query_url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?collection_concept_id=C3565574177-NSIDC_CPRD&bounding_box=113.897029812844,21.5680212096415,114.983423027249,22.5805300286631&temporal=2021-01-01T00:00:00Z,2021-12-31T23:59:59.999999Z&page_size=1"
+    },
+    {
+      "product": "GLAH14",
+      "version": "034",
+      "year": 2006,
+      "collection_concept_id": "C2153551318-NSIDC_CPRD",
+      "candidate_granules": 9,
+      "example_granule_ur": "GLAH14_634_2115_002_0001_0_01_0001.H5",
+      "example_concept_id": "G2470886817-NSIDC_CPRD",
+      "example_revision": 1,
+      "query_url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?collection_concept_id=C2153551318-NSIDC_CPRD&bounding_box=113.897029812844,21.5680212096415,114.983423027249,22.5805300286631&temporal=2006-01-01T00:00:00Z,2006-12-31T23:59:59.999999Z&page_size=1"
+    }
+  ]
+}

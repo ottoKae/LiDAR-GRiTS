@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local research archives and pilot records
+.test-tmp/
+outputs/
+state/
+pilot-data/
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+/tooling/diagnostics/
+/docs/DATA_MANAGEMENT_ZH.md
+/docs/IMPLEMENTATION_PLAN_ZH.md
+/docs/LIDAR_AEF_ZH.md
+/docs/PLAN_REVIEW_ZH.md
+/docs/evidence/aef_baseline_20261201.json

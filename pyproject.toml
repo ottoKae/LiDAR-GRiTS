@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lidar-grits"
+version = "0.1.0"
+description = "Download and manage spaceborne lidar observations by MGRS area and year"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+  "earthaccess>=0.14,<1",
+  "h5py>=3.8,<4",
+  "numpy>=1.23",
+  "pyarrow>=18,<25",
+  "pyproj>=3.6,<4",
+  "requests>=2.28,<3",
+  "shapely>=2,<3",
+]
+
+[project.optional-dependencies]
+gee = [
+  "aef-grits[gee] @ git+https://github.com/ottoKae/AEF-GRiTS.git@46af826d5453fd2e6f30a88af63e70514221c1e1",
+]
+
+[project.urls]
+Repository = "https://github.com/ottoKae/LiDAR-GRiTS"
+
+[project.scripts]
+lidar-grits = "gedi_grits.cli:main"
+gedi-grits = "gedi_grits.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

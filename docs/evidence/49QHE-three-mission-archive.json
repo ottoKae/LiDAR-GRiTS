@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-01T17:20:13.632807+00:00",
+  "tiles": [
+    "49QHE"
+  ],
+  "management_aoi_sha256": "9aeb4663df4c4b376c915a8cde6547d197a534aad68b14da0f49da5ef5a9e027",
+  "selected_years_match_local_history": true,
+  "products": [
+    {
+      "product": "GEDI02_A",
+      "version": "003",
+      "collection_id": "gedi02-a-82dfa4e0b7e725ef",
+      "unit": "footprint",
+      "history_years_returned": 24,
+      "years": [
+        {
+          "year": 2006,
+          "coverage_status": "outside_mission",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        },
+        {
+          "year": 2020,
+          "coverage_status": "not_scanned",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        },
+        {
+          "year": 2021,
+          "coverage_status": "complete",
+          "source_tables": 66,
+          "cache_as_of": "2026-12-01T15:47:41.430577+00:00",
+          "n_source_records": 673090,
+          "unique_observations": 673090,
+          "standard_quality": {
+            "equals": {
+              "quality_flag": 1,
+              "degrade_flag": 0
+            },
+            "passing_source_records": 244036
+          },
+          "active_files": 66
+        }
+      ]
+    },
+    {
+      "product": "ATL08",
+      "version": "007",
+      "collection_id": "atl08-328a034f9dc0bd58",
+      "unit": "100 m land segment",
+      "history_years_returned": 24,
+      "years": [
+        {
+          "year": 2006,
+          "coverage_status": "outside_mission",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        },
+        {
+          "year": 2020,
+          "coverage_status": "not_scanned",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        },
+        {
+          "year": 2021,
+          "coverage_status": "complete",
+          "source_tables": 35,
+          "cache_as_of": "2026-12-01T17:12:09.926382+00:00",
+          "n_source_records": 56003,
+          "unique_observations": 56003,
+          "native_quality": {
+            "field": "can_quality_score",
+            "valid_source_records": 13488,
+            "missing_source_records": 42515,
+            "source_records_by_value": {
+              "40": 637,
+              "45": 168,
+              "50": 2186,
+              "55": 1123,
+              "60": 2662,
+              "65": 1656,
+              "70": 1693,
+              "75": 1015,
+              "80": 1134,
+              "85": 377,
+              "90": 531,
+              "95": 284,
+              "100": 22
+            }
+          },
+          "active_files": 35
+        }
+      ]
+    },
+    {
+      "product": "GLAH14",
+      "version": "034",
+      "collection_id": "glah14-52c98030bcbf90d9",
+      "unit": "40 Hz shot",
+      "history_years_returned": 24,
+      "years": [
+        {
+          "year": 2006,
+          "coverage_status": "complete",
+          "source_tables": 9,
+          "cache_as_of": "2026-12-01T17:12:26.402339+00:00",
+          "n_source_records": 1676,
+          "unique_observations": 1676,
+          "standard_quality": {
+            "equals": {
+              "elev_use_flg": 0
+            },
+            "passing_source_records": 1676
+          },
+          "native_quality": {
+            "field": "elev_use_flg",
+            "valid_source_records": 1676,
+            "missing_source_records": 0,
+            "source_records_by_value": {
+              "0": 1676
+            }
+          },
+          "active_files": 9
+        },
+        {
+          "year": 2020,
+          "coverage_status": "outside_mission",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        },
+        {
+          "year": 2021,
+          "coverage_status": "outside_mission",
+          "source_tables": null,
+          "cache_as_of": null,
+          "n_source_records": null,
+          "unique_observations": null,
+          "active_files": 0
+        }
+      ]
+    }
+  ]
+}
