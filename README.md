@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/logo.svg" width="224" height="189" alt="LiDAR-GRiTS — three laser observation tracks within an orange orbit"></p>
 <p align="center">
-  <em>A local archive for NASA GEDI, ICESat-2 and ICESat observations.</em><br>
-  <em>Choose your MGRS tiles, then download individual years or the full mission record.</em>
+  <em>A LiDAR spatiotemporal data cube ready for direct agentic access.</em><br>
+  <em>Native footprint, segment and shot records in annual GeoParquet partitions, indexed by SQLite.</em>
 </p>
 <p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a></p>
 <p align="center">

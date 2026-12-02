@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/logo.svg" width="224" height="189" alt="LiDAR-GRiTS，橙色轨道环绕三类激光观测轨迹"></p>
 <p align="center">
-  <em>在本地管理 NASA 的 GEDI、ICESat-2 和 ICESat 星载激光观测。</em><br>
-  <em>选定 MGRS 瓦片，按指定年份或任务全历史下载。</em>
+  <em>可供智能体直接访问的 LiDAR 时空数据立方体。</em><br>
+  <em>原生足迹、分段和激光观测点记录，按年分区存储为 GeoParquet，由 SQLite 建立索引。</em>
 </p>
 <p align="center"><a href="README.md">English</a> | <strong>简体中文</strong></p>
 <p align="center">
