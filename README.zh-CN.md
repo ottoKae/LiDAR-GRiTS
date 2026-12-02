@@ -91,3 +91,9 @@ lidar-grits query-region --tiles 49QHE --years 2006 2021 --store $store
 | GLAH14 V034 | 2006 | 9（3） | 1,676 个观测点 | 1,676 个满足 `elev_use_flg=0` |
 
 重复执行已保存的计划时，全部 110 个分区均得到复用，新增观测数据为 0 字节。使用 NASA 原始 HDF5 独立抽查，比对通过的记录包含 17,288 个 GEDI 足迹的标识与质量字段、270 个 ATL08 分段及 58 个 GLAH14 观测点。
+
+## 哪些资料可以公开
+
+公开文档包括中英文 README 和 49QHE 网格说明。`docs/evidence/` 下的两份 JSON 汇总可作为公开验收报告的字段示例。请将数据目录放在仓库外。集合元数据、下载计划、日志和导出清单可能包含本机路径、研究区边界或任务标识。凭据和内部研究笔记请存放在私有目录。
+
+首次提交前，请将本仓库的 Git `user.email` 设为 GitHub 邮箱设置中提供的 noreply 地址，推送前检查已暂存的差异。新增公开文档和示例时，需在 `.gitignore` 中逐项放行。构建公开发行包时，请从发行标签的干净检出目录开始。[GitHub 邮箱设置](https://github.com/settings/emails)

@@ -91,3 +91,9 @@ These full-year runs used the 49QHE management area. The granule counts include 
 | GLAH14 V034 | 2006 | 9 (3) | 1,676 shots | 1,676 with `elev_use_flg=0` |
 
 Repeating the saved plans reused all 110 partitions and wrote zero new observation data bytes. Independent spot checks against native NASA HDF5 granules matched 17,288 GEDI shot IDs and quality flags, 270 ATL08 segments and 58 GLAH14 shots.
+
+## What to share
+
+The public documentation consists of the two READMEs and the 49QHE grid notes. The two JSON summaries in `docs/evidence/` show which fields are suitable for a public validation report. Keep your data store outside the checkout. Collection metadata, download plans, logs and export manifests can contain local paths, study boundaries or job identifiers. Keep credentials and internal research notes in private storage.
+
+Before your first commit, set this clone’s `user.email` to the noreply address from your GitHub email settings. Review the staged diff before pushing. New documentation and examples need an explicit entry in `.gitignore`. Build public packages from a clean checkout of the release tag. [GitHub commit email settings](https://github.com/settings/emails)
