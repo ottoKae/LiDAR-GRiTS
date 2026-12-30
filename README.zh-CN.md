@@ -3,7 +3,7 @@
   <em>可供智能体直接访问的 LiDAR 时空数据立方体。</em><br>
   <em>原生足迹、分段和激光观测点记录，按年分区存储为 GeoParquet，由 SQLite 建立索引。</em>
 </p>
-<p align="center"><a href="README.md">English</a> | <strong>简体中文</strong></p>
+<p align="center"><a href="README.md">English</a> | <strong>简体中文</strong> · <a href="https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md">GRiTS Data Cubes</a></p>
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 或更高版本"></a>
   <a href="https://github.com/ottoKae/LiDAR-GRiTS/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-orange" alt="发行版 v0.1.0"></a>
