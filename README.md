@@ -6,8 +6,8 @@
 <p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS Data Cubes</a></p>
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 or later"></a>
-  <a href="https://github.com/ottoKae/LiDAR-GRiTS/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-orange" alt="Release v0.1.0"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="Apache License 2.0"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/source-0.1.1-orange" alt="Source version 0.1.1"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GRiTS%20NC%201.0-226476" alt="GRiTS Noncommercial Software License 1.0"></a>
 </p>
 <p align="center">
   <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Windows-Python%203.12-0078D4" alt="Windows tests on Python 3.12"></a>
@@ -104,3 +104,7 @@ Repeating the saved plans reused all 110 partitions and wrote zero new observati
 The public documentation includes the two READMEs, the 49QHE grid notes and the agent skill. The two JSON summaries in `docs/evidence/` show which fields are suitable for a public validation report. Keep your data store outside the checkout. Collection metadata, download plans, logs and export manifests can contain local paths, study boundaries or job identifiers. Keep credentials and internal research notes in private storage.
 
 Before your first commit, set this clone’s `user.email` to the noreply address from your GitHub email settings. Review the staged diff before pushing. New documentation and examples need an explicit entry in `.gitignore`. Build public packages from a clean checkout of the release tag. [GitHub commit email settings](https://github.com/settings/emails)
+
+## Software license
+
+**[GRiTS Noncommercial Software License 1.0](LICENSE)**　Starting with `0.1.1`, project-owned code is free for noncommercial research, teaching and personal projects. **Commercial use and paid delivery are prohibited**, including paid client work by universities, internal business use and paid APIs. Earlier versions and third-party materials retain their original terms.

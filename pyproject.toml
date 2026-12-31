@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lidar-grits"
-version = "0.1.0"
+version = "0.1.1"
 description = "Download and manage spaceborne lidar observations by MGRS area and year"
 readme = "README.md"
-license = "Apache-2.0"
+license = "LicenseRef-GRiTS-Noncommercial-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
