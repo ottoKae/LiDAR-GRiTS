@@ -6,8 +6,8 @@
 <p align="center"><a href="README.md">English</a> | <strong>简体中文</strong> · <a href="https://github.com/ottoKae/GRiTS-Resolver/blob/main/README.zh-CN.md">GRiTS Data Cubes</a></p>
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 或更高版本"></a>
-  <a href="https://github.com/ottoKae/LiDAR-GRiTS/releases/tag/v0.1.0"><img src="https://img.shields.io/badge/release-v0.1.0-orange" alt="发行版 v0.1.0"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="Apache 2.0 许可证"></a>
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/source-0.1.1-orange" alt="源码版本 0.1.1"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GRiTS%20NC%201.0-226476" alt="GRiTS 非商业软件许可 1.0"></a>
 </p>
 <p align="center">
   <a href=".github/workflows/test.yml"><img src="https://img.shields.io/badge/Windows-Python%203.12-0078D4" alt="Windows 测试使用 Python 3.12"></a>
@@ -104,3 +104,7 @@ lidar-grits query-region --tiles 49QHE --years 2006 2021 --store $store
 公开文档包括中英文 README、49QHE 网格说明和助手使用的下载技能。`docs/evidence/` 下的两份 JSON 汇总可作为公开验收报告的字段示例。请将数据目录放在仓库外。集合元数据、下载计划、日志和导出清单可能包含本机路径、研究区边界或任务标识。凭据和内部研究笔记请存放在私有目录。
 
 首次提交前，请将本仓库的 Git `user.email` 设为 GitHub 邮箱设置中提供的 noreply 地址，推送前检查已暂存的差异。新增公开文档和示例时，需在 `.gitignore` 中逐项放行。构建公开发行包时，请从发行标签的干净检出目录开始。[GitHub 邮箱设置](https://github.com/settings/emails)
+
+## 软件许可
+
+**[GRiTS 非商业软件许可 1.0](LICENSE)**　自有代码从本版（`0.1.1`）起免费用于非商业科研、教学和个人项目。**禁止商用及有偿交付**，包括高校承接的有偿委托项目、企业内部商业运营和收费 API。旧版及第三方材料保留原有条款。
