@@ -3,7 +3,7 @@
   <em>A LiDAR spatiotemporal data cube ready for direct agentic access.</em><br>
   <em>Native footprint, segment and shot records in annual GeoParquet partitions, indexed by SQLite.</em>
 </p>
-<p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/ottoKae/GRiTS-Resolver">GRiTS Data Cubes</a></p>
+<p align="center"><strong>English</strong> | <a href="README.zh-CN.md">简体中文</a> · <a href="https://github.com/ottoKae/GRiTS_Data_Cubes_Agent">GRiTS Agent</a></p>
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white" alt="Python 3.10 or later"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/source-0.1.1-orange" alt="Source version 0.1.1"></a>
